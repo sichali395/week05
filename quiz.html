@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS Quiz</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>Basic HTML and CSS Quiz</h1>
+            <p class="quiz-description">Test your knowledge of web development fundamentals</p>
+        </div>
+        
+        <div class="quiz-content">
+            <form id="quiz-form">
+                <!-- Question 1: Text input -->
+                <div class="question">
+                    <label for="q1">
+                        <span class="question-number">1</span>
+                        <span class="question-text">What does the acronym CSS stand for? <span class="required">*</span></span>
+                    </label>
+                    <input type="text" id="q1" name="q1" placeholder="Enter your answer" required>
+                </div>
+                
+                <!-- Question 2: Textarea -->
+                <div class="question">
+                    <label for="q2">
+                        <span class="question-number">2</span>
+                        <span class="question-text">How are id and class attributes selected in CSS? <span class="required">*</span></span>
+                    </label>
+                    <textarea id="q2" name="q2" placeholder="Provide a detailed explanation" required></textarea>
+                </div>
+                
+                <!-- Question 3: Select dropdown -->
+                <div class="question">
+                    <label for="q3">
+                        <span class="question-number">3</span>
+                        <span class="question-text">Which of the following is a valid CSS comment? <span class="required">*</span></span>
+                    </label>
+                    <select id="q3" name="q3" required>
+                        <option value="" selected disabled>Choose One ...</option>
+                        <option value="option1">/* This is a CSS comment */</option>
+                        <option value="option2">// This is a CSS comment</option>
+                        <option value="option3">&lt;!-- This is a CSS comment --&gt;</option>
+                    </select>
+                </div>
+                
+                <!-- Question 4: Number input -->
+                <div class="question">
+                    <label for="q4">
+                        <span class="question-number">4</span>
+                        <span class="question-text">What is the bottom margin given this declaration? <code>margin: 10px 5px 15px;</code> <span class="required">*</span></span>
+                    </label>
+                    <input type="number" id="q4" name="q4" placeholder="Enter a number" required>
+                </div>
+                
+                <div class="submit-container">
+                    <button type="submit">Submit Quiz</button>
+                </div>
+            </form>
+        </div>
+        
+        <div class="quiz-footer">
+            <p>Complete all questions before submitting</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('quiz-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Quiz submitted! In a real application, this would send your answers to a server.');
+        });
+    </script>
+</body>
+</html>
